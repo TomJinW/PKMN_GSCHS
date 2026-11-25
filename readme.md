@@ -1,10 +1,13 @@
 # 宝可梦·金/银 中文 v1.2 汉化版 by Tom_C
 
-### **注意：新版美版汉化版在这里（右侧为美版汉化）：**
+### **注意1：新版美版汉化版在这里（右侧为美版汉化）：**
 
 [https://github.com/TomJinW/pokegoldCHS](https://github.com/TomJinW/pokegoldCHS)
 
 ![avatar](./img/img002.jpg)
+
+### **注意2：本汉化版（韩版汉化）构建迁移到基于RGBDS编译的新repo：**
+[https://github.com/TomJinW/pokegold-kr-CHS](https://github.com/TomJinW/pokegold-kr-CHS)
 
 ## 如何反馈
 
